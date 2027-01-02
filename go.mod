@@ -3,7 +3,7 @@ module github.com/quinnypig/zcam-controller
 go 1.23
 
 require (
-	github.com/cavaliergopher/grab/v3 v3.0.1
+	github.com/cavaliergopher/grab/v3 v3.1.0
 	github.com/cenkalti/backoff/v5 v5.0.3
 	github.com/cenkalti/backoff/v7 v7.1.5
 	github.com/cenkalti/backoff/v7 v7.1.5
